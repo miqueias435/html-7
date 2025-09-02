@@ -1,0 +1,66 @@
+Conversa aberta. 1 mensagem lida.
+
+Pular para o conteúdo
+Como usar o Gmail com leitores de tela
+(sem assunto)
+
+
+Miqueias Oliveira <miqueiaoliveira2007@gmail.com>
+21:37 (há 5 minutos)
+para mim
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Saúde e alimentação andam juntas</title>
+<meta name="description" content="conscientização">
+<style>
+body {
+background-color: whitle;
+}
+
+h1 {
+color: #336699;
+text-align: center;
+}
+
+h2 {
+color: green;
+text-align: center;
+}
+</style>
+</head>
+
+<body>
+<header>
+<h1>Quanto a sua saúde vale</h1>
+<p>A sua saúde em dia</p>
+</header>
+
+<main>
+<section>
+<h2><strong>A saúde em pauta</strong></h2>
+<p>Sua saúde é sua <b>maior riqueza</b>, e a cuide dela na sua vida.</p>
+<p>Vamos te mostrar qual é a importância de ter saúde.</p>
+<h3>Benefícios de ter bem-estar</h3>
+<ul>
+<li>Disposição</li>
+<li>Fortalecimento do sistema imunológico</li>
+<li>Melhora da qualidade de sono</li>
+<li>Redução de estresse e imunidade</li>
+</ul>
+<a href="https://www.saudeemdia.com.br">Acesse nosso site para mais informações</a>
+</section>
+
+<section>
+<h2>Alimentação Saudável</h2>
+<p>Uma dieta balanceada é fundamental para o bem-estar. Inclua mais frutas, vegetais e proteínas magras em suas refeições diárias.</p>
+</section>
+</main>
+
+<footer>
+<p>Direitos reservados 2025. Para mais informações, entre em contato com o e-mail: miqeuywi@gmail.com</p>
+</footer>
+</body>
+</html>
+<a href="https://www.saudeemdia.com.br" class="btn">Saiba mais</a>
